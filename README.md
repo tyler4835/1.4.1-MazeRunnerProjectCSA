@@ -7,3 +7,7 @@
    -   One last retrospective of task
 * Presentation details - Video + Aryan's and Tyler's VOs
 * Use the files in this REPO in the EscapeRoom.java program
+* Production backlog:
+* Day 1: Create REPO and put files in here and add readME
+* Day 2: Create production backlog and start working on some of the code:
+*     - Task 1: Understand the GUI provided (est. 20mins) and find out actual time taken (Total time: 40mins)
