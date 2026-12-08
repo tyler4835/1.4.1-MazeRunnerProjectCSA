@@ -28,7 +28,6 @@ public class EscapeRoom
       // Note that you must adjust the score with any method that returns a score
       // Optional: create a custom image for your player use the file player.png on disk
     
-      /**** provided code:
       // set up the game
       boolean play = true;
       while (play)
@@ -36,7 +35,6 @@ public class EscapeRoom
         // get user input and call game methods to play 
         play = false;
       }
-      */
 
   public static void main(String[] args) 
   {      
