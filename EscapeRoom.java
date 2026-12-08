@@ -33,7 +33,7 @@ public class EscapeRoom
       while (play)
       {
         // get user input and call game methods to play 
-        play = false;
+        // play = false;
       }
 
   public static void main(String[] args) 
