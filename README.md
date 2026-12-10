@@ -12,4 +12,6 @@
 * Day 2: Create production backlog and start working on some of the code:
     - Task 1: Understand the GUI provided (est. 20mins) and find out actual time taken (Total time: 40mins)
 * Day 3: Code the WASD Movement and pickup action
-    - Task 1: Understand GUI provided for the pickup method (30mins)
+    - Task 1: Understand GUI provided for the pickup method and WASD movement (30mins)
+    - Task 2: Take quiz (20mins)
+    - Task 3: Understand assignment and how we want to plan out the win condition
