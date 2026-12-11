@@ -15,3 +15,6 @@
     - Task 1: Understand GUI provided for the pickup method and WASD movement (30mins)
     - Task 2: Take quiz (20mins)
     - Task 3: Understand assignment and how we want to plan out the win condition
+* Day 4: Work on the rest of the features
+    - Task 1: Understand GUI
+    - Task 2: 
