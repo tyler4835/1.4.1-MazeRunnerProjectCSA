@@ -19,5 +19,6 @@
     - Task 1: Understand GUI for more features (10mins)
     - Task 2: Write code (30mins)
 * Day 5: Finish the code (50mins)
-    - Task 1: Write code for jump, help, trap settings, etc. (+10mins)
+    - Task 1: Write code for jump, help, trap settings, etc. (40mins)
     - Task 2: Write on production backlog (10mins parallel)
+    - Task 3: Plan out how we want to make video (5mins)
