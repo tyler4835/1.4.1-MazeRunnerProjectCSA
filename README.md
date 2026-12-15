@@ -22,3 +22,9 @@
     - Task 1: Write code for jump, help, trap settings, etc. (40mins)
     - Task 2: Write on production backlog (10mins parallel)
     - Task 3: Plan out how we want to make video (5mins)
+* Day 6: Plan out video
+    - Task 1: Assign roles for videos (5mins)
+    - Task 2: Plan out content of video (15mins)
+    - Task 3: Come up with each persons' individual script (30mins+)
+
+ * Tyler's retrospective: "This project went extremely well. Rather than sticking to just one driver and just one navigator throughout the entire project. We did half the project with one person as the driver and the other person as a navigator and the rest of the project with us two switching roles. This impacted the amount of work we were able to get done was exponential relative to the standard 'just one driver and just one navigator' idea. Overall, the amount of total time for us to work was significantly cut down. Although understanding the GUI given by PLTW was the toughest part, we get it done."
