@@ -18,7 +18,7 @@
 * Day 4: Work on the rest of the features
     - Task 1: Understand GUI for more features (10mins)
     - Task 2: Write code (30mins)
-* Day 5: Finish the code (50mins)
+* Day 5: Finish the code
     - Task 1: Write code for jump, help, trap settings, etc. (40mins)
     - Task 2: Write on production backlog (10mins parallel)
     - Task 3: Plan out how we want to make video (5mins)
